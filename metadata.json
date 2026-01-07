@@ -1,0 +1,8 @@
+{
+  "name": "ExecFluent",
+  "description": "Premium Executive English platform for East Asian markets (CN/JP/KR) featuring high-fidelity classrooms and AI-enhanced lesson planning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
